@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Kubernetes downloaded binaries
+src/main/resources/kubectl
+src/main/resources/kubectl.sha256
+
+# Local environment configuration
+.env
