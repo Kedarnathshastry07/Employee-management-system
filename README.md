@@ -463,4 +463,4 @@ Through this project, I gained practical experience in:
 
 Developed as a full-stack application and hands-on DevOps learning project.
 
-# Technologies: Spring Boot | React | MySQL | Docker | Kubernetes | Jenkins | GitHub
+Technologies: Spring Boot | React | MySQL | Docker | Kubernetes | Jenkins | GitHub
