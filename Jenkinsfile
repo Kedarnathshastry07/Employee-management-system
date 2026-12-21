@@ -8,10 +8,12 @@ pipeline {
             }
         }
 
-        stage('Build') {
+        stage('Build and Test') {
             steps {
-                sh 'chmod +x mvnw'
-                sh './mvnw clean package'
+                withCredentials([string(credentialsId: 'db-password', variable: 'DB_PASSWORD')]) {
+                    sh 'chmod +x mvnw'
+                    sh './mvnw clean package'
+                }
             }
         }
 
