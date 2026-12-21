@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: employee-management
-          image: employee-management-system:v1
+          image: employee-management-system:v2
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8085

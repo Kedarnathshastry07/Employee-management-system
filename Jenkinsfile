@@ -17,7 +17,7 @@ pipeline {
 
         stage('Docker Build') {
             steps {
-                sh 'docker build -t employee-management-system:v1 .'
+                sh 'docker build -t employee-management-system:v2 .'
             }
         }
 
