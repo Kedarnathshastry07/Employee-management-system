@@ -38,3 +38,10 @@ src/main/resources/kubectl.sha256
 
 # Local environment configuration
 .env
+# React dependencies and build output
+employee-frontend/node_modules/
+employee-frontend/dist/
+
+# Environment secrets
+.env
+**/.env

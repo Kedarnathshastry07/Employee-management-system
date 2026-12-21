@@ -1,0 +1,90 @@
+.message {
+  margin-bottom: 20px;
+  padding: 12px;
+  background: #e0f2fe;
+  color: #075985;
+  border-radius: 6px;
+}
+
+.search-form {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.search-form button,
+.employee-form button {
+  cursor: pointer;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  margin: 3px;
+}
+
+.edit-btn {
+  background: #2563eb;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.edit-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employee-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.employee-section th,
+.employee-section td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.employee-section th {
+  background: #eff3f8;
+}
+
+.employee-section tr:hover {
+  background: #f8fafc;
+}
+
+@media (max-width: 600px) {
+  .search-form {
+    flex-wrap: wrap;
+  }
+
+  .search-form button {
+    padding: 10px 14px;
+  }
+}
