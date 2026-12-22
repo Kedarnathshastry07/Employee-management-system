@@ -331,6 +331,7 @@ Docker Compose manages the application and database containers together. The per
                             |
                             v
                    PERSISTENT VOLUME
+                   
 
 Kubernetes manages application pods, services, database connectivity, and persistent storage.
 
