@@ -40,44 +40,7 @@ Docker Desktop	Local Kubernetes environment
 * Run the application using Docker Compose.
 * Deploy the application using Kubernetes.
 
-# 4. Project Structure
-
-employee-management-system/
-│
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── .../
-│   │   │       ├── controller/
-│   │   │       ├── entity/
-│   │   │       ├── repository/
-│   │   │       └── service/
-│   │   │
-│   │   └── resources/
-│   │       └── application.properties
-│   │
-│   └── test/
-│       └── resources/
-│           └── application.properties
-│
-├── employee-frontend/
-│   ├── src/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── main.jsx
-│   ├── package.json
-│   └── index.html
-│
-├── Dockerfile
-├── docker-compose.yml
-├── Jenkinsfile
-├── mysql-deployment.yaml
-├── employee-deployment.yaml
-├── .gitignore
-├── pom.xml
-└── README.md
-
-# 5. Step-by-Step Project Implementation
+# 4. Step-by-Step Project Implementation
 
 # Step 1: Backend Development
 
@@ -263,7 +226,7 @@ Completed the following setup activities:
 
 The Jenkins pipeline was configured, but a fully successful end-to-end pipeline execution remains pending because of the database authentication issue during the test stage.
 
-# 6. Application Workflow
+# 5. Application Workflow
 
 The application follows a three-tier architecture.
 
@@ -295,7 +258,7 @@ Workflow Explanation
 8. Spring Boot sends a response to React.
 9. React displays the updated information to the user.
 
-# 7. Docker Compose Workflow
+# 6. Docker Compose Workflow
 
        DOCKER COMPOSE
               |
@@ -313,7 +276,7 @@ Workflow Explanation
 
 Docker Compose manages the application and database containers together. The persistent volume stores MySQL data beyond individual container restarts.
 
-# 8. Kubernetes Workflow
+# 7. Kubernetes Workflow
 
              KUBERNETES
              (Docker Desktop)
@@ -335,7 +298,7 @@ Docker Compose manages the application and database containers together. The per
 
 Kubernetes manages application pods, services, database connectivity, and persistent storage.
 
-# 9. Jenkins CI/CD Workflow
+# 8. Jenkins CI/CD Workflow
 
         DEVELOPER
              |
@@ -371,7 +334,7 @@ Pipeline Stages
 
 Status: Jenkins pipeline configuration is complete; successful end-to-end execution is still pending.
 
-# 10. Complete Project Architecture
+# 9. Complete Project Architecture
 
                   USER
                     |
@@ -396,7 +359,7 @@ Status: Jenkins pipeline configuration is complete; successful end-to-end execut
                              SERVICES
        GITHUB  --->  JENKINS CI/CD
 
-# 11. How to Run the Project
+# 10. How to Run the Project
 
 Run the Backend
 
@@ -434,7 +397,7 @@ Check the pods:
 
 kubectl get pods
 
-# 12. Project Outcome
+# 11. Project Outcome
 
 Through this project, I gained practical experience in:
 
@@ -450,7 +413,7 @@ Through this project, I gained practical experience in:
 * Working with Kubernetes Services, Secrets, and Persistent Volume Claims.
 * Configuring Jenkins pipelines for CI/CD.
 
-# 13. Future Enhancements
+# 12. Future Enhancements
 
 * Complete and verify the Jenkins CI/CD pipeline.
 * Add authentication and authorization.
@@ -458,7 +421,7 @@ Through this project, I gained practical experience in:
 * Deploy the application to a cloud Kubernetes environment.
 * Add monitoring and logging.
 
-# 14. Author
+# 13. Author
 
 # Employee Management System
 
